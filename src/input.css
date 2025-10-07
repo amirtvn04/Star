@@ -1,0 +1,171 @@
+@import "tailwindcss";
+
+@layer base {
+    @font-face {
+        font-family: "bakh regular";
+        src: local("bakh"), url("../fonts/bakh/bakh-regular.woff") format("woff");
+        font-display: swap;
+    }
+
+    @font-face {
+        font-family: "bakh bold";
+        src: local("bakh"), url("../fonts/bakh/bakh-bold.woff") format("woff");
+        font-display: swap;
+    }
+
+    @font-face {
+        font-family: "bakh fat";
+        src: local("bakh"), url("../fonts/bakh/bakh-fat.woff") format("woff");
+        font-display: swap;
+    }
+
+    @font-face {
+        font-family: "bakh heavy";
+        src: local("bakh"), url("../fonts/bakh/bakh-heavy.woff") format("woff");
+        font-display: swap;
+    }
+
+    @font-face {
+        font-family: "bakh light";
+        src: local("bakh"), url("../fonts/bakh/bakh-light.woff") format("woff");
+        font-display: swap;
+    }
+
+    @font-face {
+        font-family: "bakh medium";
+        src: local("bakh"), url("../fonts/bakh/bakh-medium.woff") format("woff");
+        font-display: swap;
+    }
+
+    @font-face {
+        font-family: "rokh regular";
+        src: local("rokh"), url("../fonts/rokh/Rokh-Regular.otf");
+        font-display: swap;
+    }
+
+    @font-face {
+        font-family: "rokh light";
+        src: local("rokh"), url("../fonts/rokh/Rokh-Light.otf");
+        font-display: swap;
+    }
+
+    @font-face {
+        font-family: "rokh medium";
+        src: local("rokh"), url("../fonts/rokh/Rokh-Medium.otf");
+        font-display: swap;
+    }
+
+    @font-face {
+        font-family: "rokh black";
+        src: local("rokh"), url("../fonts/rokh/Rokh-Black.otf");
+        font-display: swap;
+    }
+
+    @font-face {
+        font-family: "rokh bold";
+        src: local("rokh"), url("../fonts/rokh/Rokh-Bold.otf");
+        font-display: swap;
+    }
+
+    @font-face {
+        font-family: "rokh semiBold";
+        src: local("rokh"), url("../fonts/rokh/Rokh-SemiBold.otf");
+        font-display: swap;
+    }
+
+}
+
+@utility container {
+    @apply mx-auto px-4 lg:px-2.5
+}
+
+@theme {
+    --color-mainstar: #030A1D;
+    --color-secondstar: #2D50DE;
+    --color-thirdstar: #2A4DDB;
+    --color-border-mainstar: #1935A6;
+    --color-box-star: #0F1D4E;
+    --color-footer-star: #091231;
+    --color-primary: #fecd07;
+
+    --font-bakh-light: "bakh light";
+    --font-bakh-regular: "bakh regular";
+    --font-bakh-medium: "bakh medium";
+    --font-bakh-bold: "bakh bold";
+    --font-bakh-heavy: "bakh heavy";
+    --font-bakh-fat: "bakh fat";
+    --font-rokh-regular: "rokh regular";
+    --font-rokh-bold: "rokh bold";
+    --font-rokh-light: "rokh light";
+    --font-rokh-semiBold: "rokh semiBold";
+    --font-rokh-black: "rokh black";
+    --font-rokh-medium: "rokh medium";
+
+    --animate-mouse: mouse 1.8s ease-in-out infinite;
+    @keyframes mouse {
+      0%,
+      100% {
+        transform: translateY(80%);
+        -webkit-transform: translateY(80%);
+        -moz-transform: translateY(80%);
+        -ms-transform: translateY(80%);
+        -o-transform: translateY(80%);
+}
+      50% {
+        transform: translateY(0);
+        -webkit-transform: translateY(0);
+        -moz-transform: translateY(0);
+        -ms-transform: translateY(0);
+        -o-transform: translateY(0);
+}
+    }
+
+
+}
+
+@layer components {
+    #test2 {
+        scroll-margin-block-start: 70px;
+    }
+    #test3 {
+        scroll-margin-block-start: 130px;
+    }
+    #test4 {
+        scroll-margin-block-start: 40px;
+    }
+    #test5 {
+        scroll-margin-block-start: 40px;
+    }
+    #test6 {
+        scroll-margin-block-start: 40px;
+    }
+
+    .nav-link:hover {
+        @apply text-white transition-all ease-in-out
+    }
+
+    .active-nav-link {
+        @apply text-white font-bakh-medium relative
+    }
+
+    .active-nav-link::after {
+        content: '';
+        position: absolute;
+        bottom: -15px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 6px;
+        height: 14px;
+        background: #fecd07;
+        box-shadow: 0px 0px 20px 0px #fecd07;
+        -webkit-transform: translateX(-50%);
+        -moz-transform: translateX(-50%);
+        -ms-transform: translateX(-50%);
+        -o-transform: translateX(-50%);
+        border-radius: 100px;
+        -webkit-border-radius: 100px;
+        -moz-border-radius: 100px;
+        -ms-border-radius: 100px;
+        -o-border-radius: 100px;
+}
+}
